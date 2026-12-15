@@ -12,7 +12,8 @@ Go to the arduino site (https://www.arduino.cc/en/software/) and download the la
 - Find the option "Additional Boards Manager URLs:" and paste the following url:
 https://espressif.github.io/arduino-esp32/package_esp32_index.json and click OK
 - Go to "Tools" at the top left of the program and hover over "Boards"
-- Click on Boards Manager and search for esp32. Select esp32 by Espressif Systems and press install. Wait for it to install
+- Click on "Boards Manager" and search for esp32. Select esp32 by Espressif Systems and press install. Wait for it to install
+- Open the "Tools" bar again and hover over "Boards", under "Boards Manager" hover over "esp32" and select the "DOIT ESP32 DEVKIT V1"
 - In the same Tools section, select "Port:" and select the port your ESP32 is connected to.
 
 ## Installing CH340 drivers
