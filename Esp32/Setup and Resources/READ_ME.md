@@ -21,6 +21,12 @@ The ESP32 boards given require CH340 drivers to be installed on your device. If 
 
 [Sparkfun]: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them
 
+## Installing the TFT_eSPI library
+
+- Click the "Sketch" button on the top left of your program
+- Hover over "Include Library" and click "Manage Libraries"
+- In the search bar, search for "TFT_eSPI" and click install
+
 ## User_Setup.h
 
 The User_Setup.h file contains the setup for your 1.8inch tft display for the TFT_eSPI library. Follow these intructions to place the file in the correct folder:
