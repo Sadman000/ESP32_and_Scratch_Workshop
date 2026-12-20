@@ -29,7 +29,7 @@ void loop() {
   // If it is bright (above threshold), keep all LEDs off and wait briefly
   if (ldrValue >= DARK_THRESHOLD) {
     allLedsOff();
-    delay(100) // slight delay
+    delay(100); // slight delay
     return;
   }
 
