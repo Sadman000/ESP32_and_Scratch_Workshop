@@ -3,7 +3,7 @@ const int RED_LED = 21; // Digital output pin connected to the LED
 const int YELLOW_LED = 19;
 const int GREEN_LED = 18;
 
-const int LED[] = {RED_LED, YELLOW_LED, GREEN_LED};
+const int LED[] = {RED_LED, YELLOW_LED, GREEN_LED}; // array of LEDs
 
 
 void setup() {
@@ -17,11 +17,11 @@ void loop() {
   // Convert the 0-4095 reading into a blink delay between 50 ms (fast) and 1000 ms (slow)
   int blinkDelay = map(analogValue, 0, 4095, 50, 1000);
 
-
-  for (int each_LED : LED) {
-    digitalWrite(each_LED, HIGH); // Turn the LED ON
+  // we use a for loop to loop through each LED in the LED array
+  for (int i = 0; i < 3; i++) {
+    digitalWrite(LED[i], HIGH); // Turn the LED ON
     delay(blinkDelay); // Keep the LED ON for blinkDelay milliseconds
-    digitalWrite(each_LED, LOW); // Turn the LED OFF
+    digitalWrite(LED[i], LOW); // Turn the LED OFF
     delay(blinkDelay); // Keep the LED OFF for blinkDelay milliseconds
   }
 
