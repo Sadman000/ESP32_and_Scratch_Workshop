@@ -14,13 +14,14 @@ https://espressif.github.io/arduino-esp32/package_esp32_index.json and click OK
 - Go to "Tools" at the top left of the program and hover over "Boards"
 - Click on "Boards Manager" and search for esp32. Select esp32 by Espressif Systems and press install. Wait for it to install
 - Open the "Tools" bar again and hover over "Boards", under "Boards Manager" hover over "esp32" and select the "DOIT ESP32 DEVKIT V1"
-- In the same Tools section, select "Port:" and select the port your ESP32 is connected to.
 
 ## Installing CH340 drivers
 
 The ESP32 boards given require CH340 drivers to be installed on your device. If your device fails to recognise the ESP32, it requires drivers. Simply install the provided CH341SER.EXE file for these drivers. If you wish, you can also obtain the drivers from [Sparkfun]
 
 [Sparkfun]: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them
+
+In the Tools bar we used previously, select "Port:" and select the port your ESP32 is connected to. Your ESP32 should now be connected!
 
 ## Installing the TFT_eSPI library
 
