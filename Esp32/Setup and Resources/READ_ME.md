@@ -21,8 +21,6 @@ The ESP32 boards given require CH340 drivers to be installed on your device. If 
 
 [Sparkfun]: https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all#drivers-if-you-need-them
 
-In the Tools bar we used previously, select "Port:" and select the port your ESP32 is connected to. Your ESP32 should now be connected!
-
 ## Installing the TFT_eSPI library
 
 - Click the "Sketch" button on the top left of your program
